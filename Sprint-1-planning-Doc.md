@@ -10,10 +10,10 @@ Content:
 
 ## 2nd Meeting
 ### Location: Slack SOEN341                     Time: 2018-01-22(10min)                  Person: all team members
-Content: Deciding which technologies will be used in this project. Laravel (web framework), PHP (main coding language for back-end development), Bootstrap (HTML, CSS and JS library for front-end development). WampServer (web server to host website locally and database manager to have a local database).
+* Content: Deciding which technologies will be used in this project. Laravel (web framework), PHP (main coding language for back-end development), Bootstrap (HTML, CSS and JS library for front-end development). WampServer (web server to host website locally and database manager to have a local database).
 
 ## 3rd Meeting
 ### Location: Slack SOEN341                     Time: 2018-01-25(20min)                  Person: all team members
-Content: Create the task breakdown and assign to people the issues.
+* Content: Create the task breakdown and assign to people the issues.
 
 
