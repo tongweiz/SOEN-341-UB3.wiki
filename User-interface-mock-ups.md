@@ -1,3 +1,3 @@
 ## Home page
 
-[[ui images/home page mock up.png]]
+[[images/home_page_mock_up.png]]
