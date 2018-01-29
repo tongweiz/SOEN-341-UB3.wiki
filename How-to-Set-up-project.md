@@ -1,1 +1,12 @@
-test
+Here are the steps needed to get the project running on your local machines: 
+
+* install composer, our dependency manager, from this website https://getcomposer.org/doc/00-intro.md
+* install XAMPP, our web server, https://www.apachefriends.org/fr/index.html and start all 5 services from the XAMPP control pannel.
+* git clone the repository, which has a laravel project in it, and open the project with PHPStorm. This preferred IDE can be found here https://www.jetbrains.com/phpstorm/download/#section=windows. To have access to it for 1 year free, get a license on their website using your concordia email.
+* Some dependencies are missing so you need to run "composer update --no-scripts" in the command line when you are in the root of the project. this will create a vendor folder. needed to run everything soomthly. 
+* In phpmyadmin, the admin of Mysql in Xampp, create a database called "projectub3" to have a local db.
+* In command line, run "php artisan migrate" to create database tables
+* In command line, run "php artisan db:seed" to fill tables with data. Now you have a running local database to work with!
+* In command line, run "php artisan serve" to host website and access it by localhost:8000. Now the website can be reached!
+
+Hope this will help set up all your local machines!
