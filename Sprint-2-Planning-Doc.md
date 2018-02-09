@@ -21,5 +21,5 @@ Content:
 ### Time: 2018-02-09(25 minutes)              
 ### People present: all team members
 Content: 
-* Dmitry had a problem with his vendor folder setup (was solved)
+* Dmytro had a problem with his vendor folder setup (was solved)
 * Ali had a problem with his composer setup (Eloy already had similar trouble before. Was solved.)
