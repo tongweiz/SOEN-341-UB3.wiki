@@ -7,3 +7,11 @@
 Content: 
 * Look up several types of templates online to have a sense of what everyone wants the pages to look like.
 * Decide on a simple template to implement during the weekend.
+
+## 2nd Meeting
+### Location: FG B040
+### Time: 2018-02-02(15 minutes)              
+### People present: all team members
+Content: 
+* Ask if anybody had some questions about the user interface they were trying to implement
+* Talk about the class attribute that is used a lot in bootstrap
