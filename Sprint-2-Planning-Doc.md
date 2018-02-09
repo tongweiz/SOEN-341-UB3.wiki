@@ -22,4 +22,4 @@ Content:
 ### People present: all team members
 Content: 
 * Dmytro had a problem with his vendor folder setup (was solved)
-* Ali had a problem with his composer setup (Eloy already had similar trouble before. Was solved.)
+* Ali had a problem with his composer setup (Eloy already had similar trouble before.)
