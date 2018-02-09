@@ -15,3 +15,11 @@ Content:
 Content: 
 * Ask if anybody had some questions about the user interface they were trying to implement
 * Talk about the class attribute that is used a lot in bootstrap
+
+## 3rd Meeting
+### Location: Slack channel
+### Time: 2018-02-09(25 minutes)              
+### People present: all team members
+Content: 
+* Dmitry had a problem with his vendor folder setup (was solved)
+* Ali had a problem with his composer setup (Eloy already had similar trouble before. Was solved.)
