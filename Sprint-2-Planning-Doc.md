@@ -18,8 +18,16 @@ Content:
 
 ## 3rd Meeting
 ### Location: Slack channel
-### Time: 2018-02-09(25 minutes)              
+### Time: 2018-02-09 morning (30 minutes)              
 ### People present: all team members
 Content: 
 * Dmytro had a problem with his vendor folder setup (was solved)
 * Ali had a problem with his composer setup (Eloy already had similar trouble before.)
+
+## 4th Meeting
+### Location: Hall Building 544
+### Time: 2018-02-09(15 minutes)              
+### People present: all team members
+Content: 
+* Making sure everybody would work on the project this weekend and next week since our sprint completion is a little behind.
+* Answer any questions about the logic to implement
