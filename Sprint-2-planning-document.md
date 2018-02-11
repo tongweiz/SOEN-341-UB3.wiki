@@ -31,3 +31,11 @@ Content:
 Content: 
 * Making sure everybody would work on the project this weekend and next week since our sprint completion is a little behind.
 * Answer any questions about the logic to implement
+
+## 4th Meeting
+### Location: Slack Channel
+### Time: 2018-02-10 (1 hour)              
+### People present: Irina, Alex, Eloy, Vibha
+Content: 
+* Helping Alex and Vibha understanding how to link two pages by a button using the routes
+* Helping Eloy with retrieving url parameters
