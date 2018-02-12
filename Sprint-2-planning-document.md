@@ -32,7 +32,7 @@ Content:
 * Making sure everybody would work on the project this weekend and next week since our sprint completion is a little behind.
 * Answer any questions about the logic to implement
 
-## 4th Meeting
+## 5th Meeting
 ### Location: Slack Channel
 ### Time: 2018-02-10 (1 hour)              
 ### People present: Irina, Alex, Eloy, Vibha
