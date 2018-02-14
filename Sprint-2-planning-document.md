@@ -41,6 +41,14 @@ Content:
 * Helping Eloy with retrieving url parameters
 
 ## 6th Meeting
+### Location: FG B040
+### Time: 2018-02-14 morning (10 minutes)              
+### People present: All team members
+Content: 
+* Talk about setting up TravisCI
+* Talk about the kind of tests that will need to be done during sprint 3.
+
+## 7th Meeting
 ### Location: H-980
 ### Time: 2018-02-14 (30 minutes)              
 ### People present: Irina, Ali
