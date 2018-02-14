@@ -39,3 +39,10 @@ Content:
 Content: 
 * Helping Alex and Vibha understanding how to link two pages by a button using the routes
 * Helping Eloy with retrieving url parameters
+
+## 6th Meeting
+### Location: H-980
+### Time: 2018-02-14 (30 minutes)              
+### People present: Irina, Ali
+Content: 
+* Helping Ali with url redirection that requires parameters.
