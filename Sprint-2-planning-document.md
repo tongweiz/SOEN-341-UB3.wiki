@@ -42,10 +42,10 @@ Content:
 
 ## 6th Meeting
 ### Location: FG B040
-### Time: 2018-02-14 morning (10 minutes)              
+### Time: 2018-02-14 morning (30 minutes)              
 ### People present: All team members
 Content: 
-* Talk about setting up TravisCI
+* Talk about setting up TravisCI and trying to set it all together.
 * Talk about the kind of tests that will need to be done during sprint 3.
 
 ## 7th Meeting
