@@ -45,7 +45,7 @@ Content:
 ### Time: 2018-02-14 morning (30 minutes)              
 ### People present: All team members
 Content: 
-* Talk about setting up TravisCI and trying to set it all together.
+* Talk about setting up TravisCI and trying to set it up.
 * Talk about the kind of tests that will need to be done during sprint 3.
 
 ## 7th Meeting
@@ -54,3 +54,10 @@ Content:
 ### People present: Irina, Ali
 Content: 
 * Helping Ali with url redirection that requires parameters.
+
+## 8th Meeting
+### Location: H-980
+### Time: 2018-02-14 (2 hours)              
+### People present: Irina, Alex
+Content: 
+* Finally succeeding in setting up TravisCI! Has access to database for tests.  
