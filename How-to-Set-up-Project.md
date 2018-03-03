@@ -11,3 +11,5 @@ Here are the steps needed to get the project running on your local machines:
 * In command line, run "php artisan serve" to host website and access it by localhost:8000. Now the website can be reached!
 
 Hope this will help set up all your local machines!
+
+EXTRA: We are now using the ZenHub plugin to make burndown charts of our issues progress. You can get the plugin to attach to your github account at: https://www.zenhub.com/blog/burndown-charts-in-github/
