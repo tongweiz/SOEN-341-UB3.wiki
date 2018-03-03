@@ -9,6 +9,7 @@ Overview of the PHP coding style used in this project:
 * Class names must be declared in StudlyCaps.
 * Method names must be declared in camelCase(). 
 * When possible, use the default controller method names (index, create, store, show, edit, update and destroy)
+* No empty pre-generated method should be left behind for nothing.
 * The opening brace goes on the next line for all methods and classes.
 * The opening brace goes on the same line for logic statements.
 * Comments should be added at the start of code block to explain the general purpose of that piece of code.
