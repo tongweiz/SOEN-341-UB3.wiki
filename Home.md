@@ -1,6 +1,7 @@
 Welcome to the SOEN-341-UB3 wiki!
 
 Here is a list of all the different wiki pages and their content:
+* Burndown Chart (charts for the finished sprints)
 * Database Structure (relationship diagram of the db tables)
 * How to Set up Project (instructions to set up project locally)
 * Sprint 1 planning doc (meeting logs for sprint 1)
