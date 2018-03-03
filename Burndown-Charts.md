@@ -1,0 +1,1 @@
+** This page will have a copy of the burndown charts when the specific sprint is finished. More details on the sprints, including the ongoing one, is available in the REPORTS TAB.*
