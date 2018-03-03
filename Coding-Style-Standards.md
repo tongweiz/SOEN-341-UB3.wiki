@@ -15,6 +15,7 @@ Overview of the PHP coding style used in this project:
 * Comments should be added at the start of code block to explain the general purpose of that piece of code.
 * Test functions must have a comment before it explaining what it is testing.
 
+***
 
 Overview of the HTML coding style used in this project:
 
