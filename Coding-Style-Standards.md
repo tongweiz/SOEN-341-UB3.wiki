@@ -19,4 +19,15 @@ Overview of the PHP coding style used in this project:
 
 Overview of the HTML coding style used in this project:
 
-* TO CHANGE
+* Start file by declaring document type with <!DOCTYPE html>.
+* Files should have html tags <html lang="en"> after the document type.
+* Common parts of the page like header, footer and sidebar should be extracted in their own file and included when needed.
+* Javascript methods should be in an external file and included in the HTML.
+* Most css should be in an external file and included in the HTML.
+* All HTML elements should be lowercase. 
+* All opening HTML elements should have a closing element.
+* Element attributes should be lowercase.
+* Attribute values should use double quotes ""
+* Use blank lines to separate logical code blocks.
+* Code indentation uses tabs. 
+* Comments should be added at the start of code block to explain the general purpose of that piece of code.
