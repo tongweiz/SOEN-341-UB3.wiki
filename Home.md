@@ -8,4 +8,4 @@ Here is a list of all the different wiki pages and their content:
 * Sprint 1 planning doc (meeting logs for sprint 1)
 * Sprint 2 planning doc (meeting logs for sprint 2)
 * Sprint 3 planning doc (meeting logs for sprint 3)
-* User interface mock ups (the desired look of all the different pages on the website) 
+* User interface mock ups (version 1 of the desired look of all the different pages on the website) 
