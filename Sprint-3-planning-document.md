@@ -20,3 +20,11 @@ Content:
 ### People present: all team members
 Content: 
 * Talk about all new branches must pass all tests before merging to the master branch.
+
+## 4th Meeting
+### Location: 8th floor Concordia
+### Time: 2018-03-05(20 minutes)              
+### People present: all team members
+Content: 
+* Look at the grading scheme for sprint 3 to make sure we are on the right track.
+* Talk about the coding standards we want/are implementing in the project.
