@@ -1,6 +1,7 @@
 Welcome to the SOEN-341-UB3 wiki!
 
 Here is a list of all the different wiki pages and their content:
+* Architecture Diagram (MVC pattern used in project)
 * Burndown Charts (charts for the finished sprints) (using ZenHub plugin)
 * Coding Style Standards (for php and html)
 * Database Structure (relationship diagram of the db tables)
