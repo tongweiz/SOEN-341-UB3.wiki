@@ -2,14 +2,14 @@
 ***
 ## 1st Meeting
 ### Location: Slack channel
-### Time: 2018-02-23(15 minutes)              
+### Time: 2018-02-20(15 minutes)              
 ### People present: all team members
 Content: 
 * Talk about re-arranging what issues where assigned to who depending on the time available to work on this project.
 
 ## 2nd Meeting
 ### Location: FG B040
-### Time: 2018-02-23(10 minutes)              
+### Time: 2018-02-21(10 minutes)              
 ### People present: all team members
 Content: 
 * Talk about what was worked on during the reading break and what will be done for the customer meeting this Friday.
@@ -23,14 +23,14 @@ Content:
 
 ## 4th Meeting
 ### Location: H967
-### Time: 2018-03-02(10 minutes)              
+### Time: 2018-03-02(15 minutes)              
 ### People present: all team members
 Content: 
 * Discuss about the small changes the customer wanted and how to implement them for the last part of this sprint.
 
 ## 5th Meeting
 ### Location: 8th floor Concordia
-### Time: 2018-03-05(20 minutes)              
+### Time: 2018-03-05(15 minutes)              
 ### People present: all team members
 Content: 
 * Look at the grading scheme for sprint 3 to make sure we have everything needed.
@@ -38,7 +38,7 @@ Content:
 
 ## 6th Meeting
 ### Location: FG B040
-### Time: 2018-03-05(30 minutes)              
+### Time: 2018-03-07(30 minutes)              
 ### People present: all team members
 Content: 
 * Talk about some bugs that were seen in the website. Still have time to fix those.
