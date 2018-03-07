@@ -41,6 +41,13 @@ Content:
 ### Time: 2018-03-07(30 minutes)              
 ### People present: all team members
 Content: 
-* Talk about some bugs that were seen in the website. Still have time to fix those.
+* Talk about some bugs that were seen in the website. Make new github issues.
 * Help Alex figure out how to show the different question listings when a label is clicked
 * Helped Eloy make the question filtering prettier.
+
+## 7th Meeting
+### Location: Slack Channel
+### Time: 2018-03-07(15 minutes)              
+### People present: all team members
+Content: 
+* Planning for the final sprint 4. (Decide which issues need to be assigned to who.)
