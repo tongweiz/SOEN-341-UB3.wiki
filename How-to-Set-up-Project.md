@@ -12,4 +12,4 @@ Here are the steps needed to get the project running on your local machines:
 
 Hope this will help set up all your local machines!
 
-EXTRA: We are now using the ZenHub plugin to make burndown charts of our issues progress. You can get the plugin to attach to your github account at: https://www.zenhub.com/blog/burndown-charts-in-github/
+EXTRA: We are now using the ZenHub plugin to make burndown charts of our issues progress. You can get the plugin to attach to your chrome browser at: https://www.zenhub.com/blog/burndown-charts-in-github/
