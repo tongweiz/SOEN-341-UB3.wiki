@@ -22,9 +22,25 @@ Content:
 * Talk about all new branches must pass all tests before merging to the master branch.
 
 ## 4th Meeting
+### Location: H967
+### Time: 2018-03-02(10 minutes)              
+### People present: all team members
+Content: 
+* Discuss about the small changes the customer wanted and how to implement them for the last part of this sprint.
+
+## 5th Meeting
 ### Location: 8th floor Concordia
 ### Time: 2018-03-05(20 minutes)              
 ### People present: all team members
 Content: 
-* Look at the grading scheme for sprint 3 to make sure we are on the right track.
+* Look at the grading scheme for sprint 3 to make sure we have everything needed.
 * Talk about the coding standards we want/are implementing in the project.
+
+## 6th Meeting
+### Location: FG B040
+### Time: 2018-03-05(30 minutes)              
+### People present: all team members
+Content: 
+* Talk about some bugs that were seen in the website. Still have time to fix those.
+* Help Alex figure out how to show the different question listings when a label is clicked
+* Helped Eloy make the question filtering prettier.
