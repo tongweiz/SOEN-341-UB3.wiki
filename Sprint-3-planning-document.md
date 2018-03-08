@@ -41,7 +41,7 @@ Content:
 ### Time: 2018-03-07(30 minutes)              
 ### People present: all team members
 Content: 
-* Talk about some bugs that were seen in the website. Make new github issues.
+* Talk about some bugs that were seen in the website. Make new github issues for sprint 4.
 * Help Alex figure out how to show the different question listings when a label is clicked
 * Helped Eloy make the question filtering prettier.
 
