@@ -5,3 +5,6 @@
 
 ## Sprint 2
 ![](https://github.com/Alex44711/SOEN-341-UB3/blob/master/images/burndown_chart_sprint2.png)
+
+## Sprint 3
+![](https://github.com/Alex44711/SOEN-341-UB3/blob/master/images/burndown_chart_sprint3.png)
