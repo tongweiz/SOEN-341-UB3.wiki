@@ -3,8 +3,17 @@
 ## 1st Meeting
 ### Location: FG B040
 ### Time: 2018-02-20(15 minutes)              
-### People present: All team members
+### People present: Alex, Vibha, Irina
 Content: 
 * Discussed about a pull request that was up and needed code review.
 * Discussed about the troubles Irina is having switching our testing code to laravel Dusk.
 * Discussed about the issues that will be closed and merged for the customer meeting this Friday.
+
+## 2nd Meeting
+### Location: Slack Channel
+### Time: 2018-02-20(20 minutes)              
+### People present: Alex, Eloy, Irina
+Content: 
+* Talk about changing the existing css file to have a sticky footer
+* Talk about how to handle guests that wanna like/dislike replies.
+* Explained Laravel Dusk since it was pretty much setup at this point.
