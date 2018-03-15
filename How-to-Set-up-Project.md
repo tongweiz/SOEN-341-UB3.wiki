@@ -13,3 +13,5 @@ Here are the steps needed to get the project running on your local machines:
 Hope this will help set up all your local machines!
 
 EXTRA: We are now using the ZenHub plugin to make burndown charts of our issues progress. You can get the plugin to attach to your chrome browser at: https://www.zenhub.com/blog/burndown-charts-in-github/
+
+EXTRA2: Tests are done using Laravel Dusk. To run the tests locally, have one command prompt running the website with "php artisan serve" and in ANOTHER command prompt, run "php artisan dusk". If an error about not finding 'Laravel\Dusk\DuskServiceProvider' pops up, try running "composer update --no-scripts" again.
