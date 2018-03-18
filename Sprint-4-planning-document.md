@@ -17,3 +17,13 @@ Content:
 * Talk about changing the existing css file to have a sticky footer
 * Talk about how to handle guests that wanna like/dislike replies.
 * Explained Laravel Dusk since it was pretty much setup at this point.
+
+## 3rd Meeting
+### Location: Hall 544
+### Time: 2018-02-20(15 minutes)              
+### People present: All team members
+Content: 
+* Iron out some details on the implementation of issue #108
+* Talk about the changes needed for pull request of issue #70
+* Talk about the bugs we have been having with testing (dusk and browserTestingKit)
+* Iron out the details for the implementation of issue #128
