@@ -27,3 +27,19 @@ Content:
 * Talk about the changes needed for pull request of issue #70
 * Talk about the bugs we have been having with testing (dusk and browserTestingKit)
 * Iron out the details for the implementation of issue #128
+
+## 4th Meeting
+### Location: Slack Channel
+### Time: 2018-02-20(15 minutes)              
+### People present: All team members
+Content: 
+* Talk about the pagination issue being worked on.
+* Figure out who will work on the oral presentation and who will work on the final report.
+
+## 5th Meeting
+### Location: FG B040
+### Time: 2018-02-20(10 minutes)              
+### People present: All team members
+Content: 
+* Make sure the last 2 sprint issues will be done by friday.
+* Look at the grading scheme to see what was left to do.
