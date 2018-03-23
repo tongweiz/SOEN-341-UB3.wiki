@@ -5,6 +5,7 @@ Here is a list of all the different wiki pages and their content:
 * Burndown Charts (charts for the finished sprints) (using ZenHub plugin)
 * Coding Style Standards (for php and html)
 * Database Structure (relationship diagram of the db tables)
+* Directory and Package Structure (where files are located in project)
 * How to Set up Project (instructions to set up project locally)
 * Sprint 1 planning doc (meeting logs for sprint 1)
 * Sprint 2 planning doc (meeting logs for sprint 2)
