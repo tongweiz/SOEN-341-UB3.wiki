@@ -1,6 +1,6 @@
 This document will outline which tests are testing which user stories and what each test is doing.
 
-## Issue #2: As a user or a guest, I want to see a home page.
+### Issue #2: As a user or a guest, I want to see a home page.
 ## Issue #3: As a user or a guest, I want to see the details of a question and its replies.
 ## Issue #4: As a user, I want to be able to fill out the information of a new question.
 ## Issue #6: As a guest, I want to be able to login or register to the system.
